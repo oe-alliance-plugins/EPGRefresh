@@ -87,7 +87,7 @@ class EPGRefresh:
 		self.jobsBeforeAutotimer = None
 		self.autotimerJobs = []
 		self.autotimerWaitDeadline = 0
-		self.finishTodos =[self._ToDoCallAutotimer, self._ToDoAutotimerCalled, self._callFinishNotifiers, self.finish]
+		self.finishTodos = [self._ToDoCallAutotimer, self._ToDoAutotimerCalled, self._callFinishNotifiers, self.finish]
 
 	def addFinishNotifier(self, notifier):
 		if not callable(notifier):
